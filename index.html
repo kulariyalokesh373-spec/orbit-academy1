@@ -1,11 +1,122 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Orbit Academy</title>
+    <meta charset="UTF-8">
+    <title>Orbit Academy</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <h1>Orbit Academy Website Live 🎉</h1>
-  <p>Agar ye text dikh raha hai to website sahi chal rahi hai.</p>
+
+<header>
+    <h1>Orbit Academy</h1>
+    <p>Complete Online & Offline Coaching Platform</p>
+</header>
+
+<section class="courses">
+    <h2>📚 Our Courses</h2>
+
+    <div class="course-box">JET / CUET</div>
+    <div class="course-box">BSTC</div>
+    <div class="course-box">CET 10+2</div>
+    <div class="course-box">CET Graduation</div>
+    <div class="course-box">2nd Grade</div>
+    <div class="course-box">Live Course (Video Lectures)</div>
+    <div class="course-box">Test Series</div>
+</section>
+
+<section class="features">
+    <h2>🎯 Learning Features</h2>
+
+    <ul>
+        <li>✅ Live & Recorded Video Lectures</li>
+        <li>✅ PDF Notes Download</li>
+        <li>✅ Online Test Series</li>
+        <li>✅ Doubt Support</li>
+        <li>✅ Daily Practice Questions</li>
+    </ul>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f2f2;
+}
+
+header {
+    background: #0d47a1;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    color: #0d47a1;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.course-box {
+    background: #e3f2fd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features li {
+    padding: 8px;
+    font-size: 16px;
+}
+
+.resources {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.resource-box {
+    background: #fff3e0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+</section>
+
+<section class="resources">
+    <h2>📥 Study Resources</h2>
+
+    <div class="resource-box">📺 Live Classes</div>
+    <div class="resource-box">📹 Recorded Videos</div>
+    <div class="resource-box">📄 PDF Notes</div>
+    <div class="resource-box">📝 Online Tests</div>
+</section>
+
+<footer>
+    <p>© 2025 Orbit Academy | All Rights Reserved</p>
+</footer>
+
 </body>
 </html>
